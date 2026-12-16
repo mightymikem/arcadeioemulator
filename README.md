@@ -318,7 +318,7 @@ Ensure your controls are working just as they should be, no matter what state yo
 2) Follow the instructions for your cabinet/board.
 3) Once done, your cabinet will appear as a new game controller you can use in any game.
 4) Give it a try! Unlicensed runs last 5 minutes at a time.
-5) If everything works, grab a licence at https://arcadeioemu.com/buy/. A licence is for life for one pc, and doesnt require an internet connection :)
+5) If everything works, grab a licence at https://arcadeioemu.com/buy/. No internet connection requires :)
 
 # Setup Videos
 - Raw Thrills: https://www.youtube.com/watch?v=3yjp-yZ1GlU
